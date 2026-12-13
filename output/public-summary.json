@@ -1,7 +1,7 @@
 {
   "username": "arhamkhnz",
   "repository_count": 31,
-  "total_code_lines": 157628,
+  "total_code_lines": 159876,
   "languages": [
     {
       "name": "Dockerfile",
@@ -13,7 +13,7 @@
     },
     {
       "name": "JavaScript",
-      "code_lines": 2373
+      "code_lines": 2464
     },
     {
       "name": "SQL",
@@ -25,7 +25,7 @@
     },
     {
       "name": "TypeScript",
-      "code_lines": 141136
+      "code_lines": 143293
     },
     {
       "name": "Vuejs Component",

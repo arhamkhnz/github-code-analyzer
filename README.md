@@ -20,11 +20,11 @@ Public, non-fork repositories owned by [@arhamkhnz](https://github.com/arhamkhnz
 
 | Language | Code lines |
 | --- | ---: |
-| TypeScript | 141,136 |
+| TypeScript | 143,293 |
 | Vuejs Component | 7,938 |
-| JavaScript | 2,373 |
+| JavaScript | 2,464 |
 | Others | 6,181 |
-| **Total** | **157,628** |
+| **Total** | **159,876** |
 <!-- PUBLIC CODE STATS END -->
 
 **To set it up:**
